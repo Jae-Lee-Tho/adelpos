@@ -77,7 +77,7 @@ export default function Study() {
           <>
             <span className="ref">{card.ref}</span>
             <span className="hint">{hint(text, settings.hintLevel, english)}</span>
-            <span className="t12 muted">눌러서 말씀 보기</span>
+            <span className="t12 muted">{english && 'ESV · '}눌러서 말씀 보기</span>
           </>
         }
         back={
