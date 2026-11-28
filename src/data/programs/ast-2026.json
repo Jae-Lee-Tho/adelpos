@@ -1,0 +1,1548 @@
+{
+  "program": {
+    "id": "ast-2026",
+    "title": "Adelpos Scripture Training (AST)",
+    "start": "2026-12-04",
+    "end": "2027-03-12",
+    "translations": [
+      {
+        "id": "woorimal",
+        "label": "우리말성경",
+        "copyright": "우리말성경 © 두란노서원"
+      },
+      {
+        "id": "krv",
+        "label": "개역개정",
+        "copyright": "성경전서 개역개정판 © 대한성서공회"
+      },
+      {
+        "id": "esv",
+        "label": "ESV",
+        "copyright": "Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved."
+      }
+    ],
+    "orientation": "2026-11-28 08:00 아델홀",
+    "checkRule": "매주 금 5:30pm 아델홀 또는 토 8pm Zoom 검사, 최대 3번, 한 글자도 틀리지 않아야 통과 (못 하면 20번 필사)",
+    "finalExam": {
+      "date": "2027-03-13",
+      "format": "빈칸 채우기 100문제",
+      "pass": 0.9,
+      "retakePass": 0.95
+    },
+    "themeVerse": {
+      "ref": "시편 1:1-2",
+      "text": "복이 있는 사람은… 오직 여호와의 율법을 즐거워하고 그 율법을 밤낮으로 깊이 생각하는 자로다."
+    }
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "start": "2026-12-04",
+      "end": "2026-12-11",
+      "checkDates": [
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "title": "이사야 53장",
+      "range": "53:1-7",
+      "verseCount": 7,
+      "cardIds": [
+        "isa53-1",
+        "isa53-2",
+        "isa53-3",
+        "isa53-4",
+        "isa53-5",
+        "isa53-6",
+        "isa53-7"
+      ]
+    },
+    {
+      "week": 2,
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "checkDates": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "title": "이사야 53장",
+      "range": "53:8-12",
+      "verseCount": 5,
+      "cardIds": [
+        "isa53-8",
+        "isa53-9",
+        "isa53-10",
+        "isa53-11",
+        "isa53-12"
+      ]
+    },
+    {
+      "week": 3,
+      "start": "2026-12-19",
+      "end": "2026-12-25",
+      "checkDates": [
+        "2026-12-26"
+      ],
+      "title": "시편 23편",
+      "range": "23:1-6 (전체)",
+      "verseCount": 6,
+      "cardIds": [
+        "ps23-1",
+        "ps23-2",
+        "ps23-3",
+        "ps23-4",
+        "ps23-5",
+        "ps23-6"
+      ]
+    },
+    {
+      "week": 4,
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "checkDates": [
+        "2027-01-02"
+      ],
+      "title": "사도신경",
+      "range": "전체",
+      "verseCount": null,
+      "cardIds": [
+        "creed-1",
+        "creed-2",
+        "creed-3"
+      ]
+    },
+    {
+      "week": 5,
+      "start": "2027-01-02",
+      "end": "2027-01-08",
+      "checkDates": [
+        "2027-01-08",
+        "2027-01-09"
+      ],
+      "title": "십계명",
+      "range": "출 20:2-17 (전체)",
+      "verseCount": 16,
+      "cardIds": [
+        "ten-0",
+        "ten-1",
+        "ten-2",
+        "ten-3",
+        "ten-4",
+        "ten-5",
+        "ten-6",
+        "ten-7",
+        "ten-8",
+        "ten-9",
+        "ten-10"
+      ]
+    },
+    {
+      "week": 6,
+      "start": "2027-01-09",
+      "end": "2027-01-15",
+      "checkDates": [
+        "2027-01-15",
+        "2027-01-16"
+      ],
+      "title": "주기도문",
+      "range": "마 6:5-13 (전체)",
+      "verseCount": 9,
+      "cardIds": [
+        "mt6-5",
+        "mt6-6",
+        "mt6-7",
+        "mt6-9",
+        "mt6-10",
+        "mt6-11",
+        "mt6-12",
+        "mt6-13"
+      ]
+    },
+    {
+      "week": 7,
+      "start": "2027-01-16",
+      "end": "2027-01-22",
+      "checkDates": [
+        "2027-01-22",
+        "2027-01-23"
+      ],
+      "title": "주제별 암송구절",
+      "range": "중심 되신 그리스도, 구원의 확신, 하나님의 속성",
+      "verseCount": 7,
+      "cardIds": [
+        "topic-1",
+        "topic-2",
+        "topic-3",
+        "topic-4",
+        "topic-5",
+        "topic-6"
+      ]
+    },
+    {
+      "week": 8,
+      "start": "2027-01-23",
+      "end": "2027-01-29",
+      "checkDates": [
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "title": "주제별 암송구절",
+      "range": "성경, 기도, 교제",
+      "verseCount": 10,
+      "cardIds": [
+        "topic-7",
+        "topic-8",
+        "topic-9",
+        "topic-10",
+        "topic-11",
+        "topic-12"
+      ]
+    },
+    {
+      "week": 9,
+      "start": "2027-01-30",
+      "end": "2027-02-05",
+      "checkDates": [
+        "2027-02-05",
+        "2027-02-06"
+      ],
+      "title": "주제별 암송구절",
+      "range": "전도, 성령 충만한 삶",
+      "verseCount": 6,
+      "cardIds": [
+        "topic-13",
+        "topic-14",
+        "topic-15",
+        "topic-16"
+      ]
+    },
+    {
+      "week": 10,
+      "start": "2027-02-06",
+      "end": "2027-02-12",
+      "checkDates": [
+        "2027-02-12",
+        "2027-02-13"
+      ],
+      "title": "주제별 암송구절",
+      "range": "시험을 이기는 삶, 순종하는 삶, 사역하는 삶",
+      "verseCount": 8,
+      "cardIds": [
+        "topic-17",
+        "topic-18",
+        "topic-19",
+        "topic-20",
+        "topic-21",
+        "topic-22"
+      ]
+    },
+    {
+      "week": 11,
+      "start": "2027-02-13",
+      "end": "2027-02-19",
+      "checkDates": [
+        "2027-02-19",
+        "2027-02-20"
+      ],
+      "title": "로마서 8장",
+      "range": "8:1-10",
+      "verseCount": 10,
+      "cardIds": [
+        "rom8-1",
+        "rom8-2",
+        "rom8-3",
+        "rom8-4",
+        "rom8-5",
+        "rom8-6",
+        "rom8-7",
+        "rom8-8",
+        "rom8-9",
+        "rom8-10"
+      ]
+    },
+    {
+      "week": 12,
+      "start": "2027-02-20",
+      "end": "2027-02-26",
+      "checkDates": [
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "title": "로마서 8장",
+      "range": "8:11-20",
+      "verseCount": 10,
+      "cardIds": [
+        "rom8-11",
+        "rom8-12",
+        "rom8-13",
+        "rom8-14",
+        "rom8-15",
+        "rom8-16",
+        "rom8-17",
+        "rom8-18",
+        "rom8-19",
+        "rom8-20"
+      ]
+    },
+    {
+      "week": 13,
+      "start": "2027-02-27",
+      "end": "2027-03-05",
+      "checkDates": [
+        "2027-03-05",
+        "2027-03-06"
+      ],
+      "title": "로마서 8장",
+      "range": "8:21-29",
+      "verseCount": 9,
+      "cardIds": [
+        "rom8-21",
+        "rom8-22",
+        "rom8-23",
+        "rom8-24",
+        "rom8-25",
+        "rom8-26",
+        "rom8-27",
+        "rom8-28",
+        "rom8-29"
+      ]
+    },
+    {
+      "week": 14,
+      "start": "2027-03-06",
+      "end": "2027-03-12",
+      "checkDates": [
+        "2027-03-12",
+        "2027-03-13"
+      ],
+      "title": "로마서 8장",
+      "range": "8:30-39",
+      "verseCount": 10,
+      "cardIds": [
+        "rom8-30",
+        "rom8-31",
+        "rom8-32",
+        "rom8-33",
+        "rom8-34",
+        "rom8-35",
+        "rom8-36",
+        "rom8-37",
+        "rom8-38",
+        "rom8-39"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "isa53-1",
+      "ref": "이사야 53:1",
+      "week": 1,
+      "group": "이사야 53장",
+      "esvQuery": "Isaiah 53:1",
+      "texts": {
+        "woorimal": "우리가 들은 이 소식을 누가 곧이 믿겠느냐? 여호와께서 그분의 팔을 누구에게 드러내셨느냐?",
+        "krv": null,
+        "esv": "Who has believed what he has heard from us? And to whom has the arm of the LORD been revealed?"
+      }
+    },
+    {
+      "id": "isa53-2",
+      "ref": "이사야 53:2",
+      "week": 1,
+      "group": "이사야 53장",
+      "esvQuery": "Isaiah 53:2",
+      "texts": {
+        "woorimal": "그는 주 앞에서 마치 새싹과 같이, 메마른 땅을 뚫고 나온 싹과 같이 자라났다. 그는 수려한 풍채도 없고 화려한 위엄도 없으니 우리가 보기에 볼품이 없었다.",
+        "krv": null,
+        "esv": "For he grew up before him like a young plant, and like a root out of dry ground; he had no form or majesty that we should look at him, and no beauty that we should desire him."
+      }
+    },
+    {
+      "id": "isa53-3",
+      "ref": "이사야 53:3",
+      "week": 1,
+      "group": "이사야 53장",
+      "esvQuery": "Isaiah 53:3",
+      "texts": {
+        "woorimal": "그는 사람들에게 멸시를 당하고 버림을 받았을 뿐 아니라 고통을 겪었고 언제나 병을 앓고 있었다. 사람들이 그를 보고서 얼굴을 가릴 만큼 그는 멸시를 당했으니 우리마저도 그를 무시해 버렸다.",
+        "krv": null,
+        "esv": "He was despised and rejected by men, a man of sorrows and acquainted with grief; and as one from whom men hide their faces he was despised, and we esteemed him not."
+      }
+    },
+    {
+      "id": "isa53-4",
+      "ref": "이사야 53:4",
+      "week": 1,
+      "group": "이사야 53장",
+      "esvQuery": "Isaiah 53:4",
+      "texts": {
+        "woorimal": "그러나 사실 그가 짊어진 병은 우리의 병이었고 그가 짊어진 아픔은 우리의 아픔이었다. 그런데도 우리는 그가 맞을 짓을 해서 하나님께서 그를 때리시고 고난을 주신다고 생각했다.",
+        "krv": null,
+        "esv": "Surely he has borne our griefs and carried our sorrows; yet we esteemed him stricken, smitten by God, and afflicted."
+      }
+    },
+    {
+      "id": "isa53-5",
+      "ref": "이사야 53:5",
+      "week": 1,
+      "group": "이사야 53장",
+      "esvQuery": "Isaiah 53:5",
+      "texts": {
+        "woorimal": "그러나 사실은 우리의 허물이 그를 찔렀고 우리의 악함이 그를 상하게 했다. 그가 책망을 받아서 우리가 평화를 누리고 그가 매를 맞아서 우리의 병이 나은 것이다.",
+        "krv": null,
+        "esv": "But he was pierced for our transgressions; he was crushed for our iniquities; upon him was the chastisement that brought us peace, and with his wounds we are healed."
+      }
+    },
+    {
+      "id": "isa53-6",
+      "ref": "이사야 53:6",
+      "week": 1,
+      "group": "이사야 53장",
+      "esvQuery": "Isaiah 53:6",
+      "texts": {
+        "woorimal": "우리는 모두 양처럼 길을 잃고 제각각 자기 길로 흩어져 가 버렸지만 여호와께서는 우리 모두의 죄악을 그에게 지우셨다.",
+        "krv": null,
+        "esv": "All we like sheep have gone astray; we have turned—every one—to his own way; and the LORD has laid on him the iniquity of us all."
+      }
+    },
+    {
+      "id": "isa53-7",
+      "ref": "이사야 53:7",
+      "week": 1,
+      "group": "이사야 53장",
+      "esvQuery": "Isaiah 53:7",
+      "texts": {
+        "woorimal": "그는 학대를 받고 괴롭힘을 당했지만 입을 열지 않았다. 마치 도살장으로 끌려가는 어린양처럼, 마치 털을 깎이는 잠잠한 어미 양처럼 그는 입을 열지 않았다.",
+        "krv": null,
+        "esv": "He was oppressed, and he was afflicted, yet he opened not his mouth; like a lamb that is led to the slaughter, and like a sheep that before its shearers is silent, so he opened not his mouth."
+      }
+    },
+    {
+      "id": "isa53-8",
+      "ref": "이사야 53:8",
+      "week": 2,
+      "group": "이사야 53장",
+      "esvQuery": "Isaiah 53:8",
+      "texts": {
+        "woorimal": "그는 강제로 끌려가 재판을 받고 처형을 받았지만 땅에서 그의 생명이 끊어지는 것을 보고서 그가 당하는 것은 내 백성의 죄악 때문이라고 중얼거리기라도 한 사람이 우리 세대 가운데 누가 있느냐?",
+        "krv": null,
+        "esv": "By oppression and judgment he was taken away; and as for his generation, who considered that he was cut off out of the land of the living, stricken for the transgression of my people?"
+      }
+    },
+    {
+      "id": "isa53-9",
+      "ref": "이사야 53:9",
+      "week": 2,
+      "group": "이사야 53장",
+      "esvQuery": "Isaiah 53:9",
+      "texts": {
+        "woorimal": "폭행을 한 적도 없고 거짓말을 입에 담은 적도 없었지만 사람들은 그의 무덤을 악인과 함께 두었고 그가 죽은 후에 부자와 함께 묻어 버렸다.",
+        "krv": null,
+        "esv": "And they made his grave with the wicked and with a rich man in his death, although he had done no violence, and there was no deceit in his mouth."
+      }
+    },
+    {
+      "id": "isa53-10",
+      "ref": "이사야 53:10",
+      "week": 2,
+      "group": "이사야 53장",
+      "esvQuery": "Isaiah 53:10",
+      "texts": {
+        "woorimal": "그러나 그가 병들어 으스러진 것은 여호와께서 원하신 일이었다. 그가 그의 생명을 속건제물로 내놓으면 그는 자손을 보면서 오래오래 살 것이다. 그리고 여호와께서 원하신 일이 그의 손에서 이뤄지고 있다.",
+        "krv": null,
+        "esv": "Yet it was the will of the LORD to crush him; he has put him to grief; when his soul makes an offering for guilt, he shall see his offspring; he shall prolong his days; the will of the LORD shall prosper in his hand."
+      }
+    },
+    {
+      "id": "isa53-11",
+      "ref": "이사야 53:11",
+      "week": 2,
+      "group": "이사야 53장",
+      "esvQuery": "Isaiah 53:11",
+      "texts": {
+        "woorimal": "그는 고통에서 벗어나서 그가 알고 있었던 자신의 사명을 제대로 이뤄 냈음을 보고 만족할 것이다. 내 종이 많은 사람들을 의롭게 할 것이다. 그는 많은 사람의 죄악을 스스로 짊어질 것이다.",
+        "krv": null,
+        "esv": "Out of the anguish of his soul he shall see and be satisfied; by his knowledge shall the righteous one, my servant, make many to be accounted righteous, and he shall bear their iniquities."
+      }
+    },
+    {
+      "id": "isa53-12",
+      "ref": "이사야 53:12",
+      "week": 2,
+      "group": "이사야 53장",
+      "esvQuery": "Isaiah 53:12",
+      "texts": {
+        "woorimal": "그러므로 나는 그에게 많은 사람들을 몫으로 나눠 주고 강한 사람들을 전리품으로 나눠 주겠다. 그가 자기 목숨을 죽음으로 내던지고 죄지은 사람들 가운데 하나로 여겨졌으며 많은 사람의 죄를 대신 지고 죄지은 사람들이 용서를 받도록 중재를 했기 때문이다.",
+        "krv": null,
+        "esv": "Therefore I will divide him a portion with the many, and he shall divide the spoil with the strong, because he poured out his soul to death and was numbered with the transgressors; yet he bore the sin of many, and makes intercession for the transgressors."
+      }
+    },
+    {
+      "id": "ps23-1",
+      "ref": "시편 23:1",
+      "week": 3,
+      "group": "시편 23편",
+      "esvQuery": "Psalm 23:1",
+      "texts": {
+        "woorimal": "여호와는 나의 목자이시니 내게 부족한 것이 없습니다.",
+        "krv": null,
+        "esv": "A Psalm of David. The LORD is my shepherd; I shall not want."
+      }
+    },
+    {
+      "id": "ps23-2",
+      "ref": "시편 23:2",
+      "week": 3,
+      "group": "시편 23편",
+      "esvQuery": "Psalm 23:2",
+      "texts": {
+        "woorimal": "그분이 나를 푸른 목장에 눕히시고 잔잔한 물가로 인도하십니다.",
+        "krv": null,
+        "esv": "He makes me lie down in green pastures. He leads me beside still waters."
+      }
+    },
+    {
+      "id": "ps23-3",
+      "ref": "시편 23:3",
+      "week": 3,
+      "group": "시편 23편",
+      "esvQuery": "Psalm 23:3",
+      "texts": {
+        "woorimal": "내 영혼을 회복시키시고 당신의 이름을 위해 의로운 길로 인도하십니다.",
+        "krv": null,
+        "esv": "He restores my soul. He leads me in paths of righteousness for his name’s sake."
+      }
+    },
+    {
+      "id": "ps23-4",
+      "ref": "시편 23:4",
+      "week": 3,
+      "group": "시편 23편",
+      "esvQuery": "Psalm 23:4",
+      "texts": {
+        "woorimal": "내가 죽음의 그림자가 드리운 골짜기를 지날 때라도 악한 것을 두려워하지 않는 이유는 주께서 나와 함께 계시기 때문입니다. 주의 지팡이와 막대기가 나를 지키시고 보호하십니다.",
+        "krv": null,
+        "esv": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me."
+      }
+    },
+    {
+      "id": "ps23-5",
+      "ref": "시편 23:5",
+      "week": 3,
+      "group": "시편 23편",
+      "esvQuery": "Psalm 23:5",
+      "texts": {
+        "woorimal": "주께서 내 적들 앞에서 내게 상을 베푸시고 내 머리에 기름을 부으셨으니 내 잔이 넘칩니다.",
+        "krv": null,
+        "esv": "You prepare a table before me in the presence of my enemies; you anoint my head with oil; my cup overflows."
+      }
+    },
+    {
+      "id": "ps23-6",
+      "ref": "시편 23:6",
+      "week": 3,
+      "group": "시편 23편",
+      "esvQuery": "Psalm 23:6",
+      "texts": {
+        "woorimal": "내 평생에 선하심과 한결같은 사랑이 진실로 나와 함께하실 것이니 내가 여호와의 집에서 영원히 살 것입니다.",
+        "krv": null,
+        "esv": "Surely goodness and mercy shall follow me all the days of my life, and I shall dwell in the house of the LORD forever."
+      }
+    },
+    {
+      "id": "rom8-1",
+      "ref": "로마서 8:1",
+      "week": 11,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:1",
+      "texts": {
+        "woorimal": "그러므로 이제 그리스도 예수 안에 있는 사람들은 정죄를 받지 않습니다.",
+        "krv": null,
+        "esv": "There is therefore now no condemnation for those who are in Christ Jesus."
+      }
+    },
+    {
+      "id": "rom8-2",
+      "ref": "로마서 8:2",
+      "week": 11,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:2",
+      "texts": {
+        "woorimal": "이는 그리스도 예수 안에 있는 생명의 성령의 법이 죄와 죽음의 법에서 여러분을 해방했기 때문입니다.",
+        "krv": null,
+        "esv": "For the law of the Spirit of life has set you free in Christ Jesus from the law of sin and death."
+      }
+    },
+    {
+      "id": "rom8-3",
+      "ref": "로마서 8:3",
+      "week": 11,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:3",
+      "texts": {
+        "woorimal": "율법이 육신으로 인해 연약해져서 할 수 없던 그 일을 하나님께서는 하셨습니다. 곧 하나님께서는 죄를 속량해 주시려고 자기 아들을 죄 있는 육신의 모습으로 보내셔서 육신 안에서 죄를 심판하셨습니다.",
+        "krv": null,
+        "esv": "For God has done what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh,"
+      }
+    },
+    {
+      "id": "rom8-4",
+      "ref": "로마서 8:4",
+      "week": 11,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:4",
+      "texts": {
+        "woorimal": "이는 육신을 따라 살지 않고 성령을 따라 사는 우리에게 율법의 요구가 이루어지게 하시려는 것입니다.",
+        "krv": null,
+        "esv": "in order that the righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to the Spirit."
+      }
+    },
+    {
+      "id": "rom8-5",
+      "ref": "로마서 8:5",
+      "week": 11,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:5",
+      "texts": {
+        "woorimal": "육신을 따라 사는 사람은 육신의 일을 생각하지만 성령을 따라 사는 사람은 성령의 일을 생각합니다.",
+        "krv": null,
+        "esv": "For those who live according to the flesh set their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things of the Spirit."
+      }
+    },
+    {
+      "id": "rom8-6",
+      "ref": "로마서 8:6",
+      "week": 11,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:6",
+      "texts": {
+        "woorimal": "육신의 생각은 죽음이지만 성령의 생각은 생명과 평안입니다.",
+        "krv": null,
+        "esv": "For to set the mind on the flesh is death, but to set the mind on the Spirit is life and peace."
+      }
+    },
+    {
+      "id": "rom8-7",
+      "ref": "로마서 8:7",
+      "week": 11,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:7",
+      "texts": {
+        "woorimal": "육신의 생각은 하나님을 적대하는 것입니다. 그것은 하나님의 법에 복종하지 않을뿐더러 복종할 수도 없습니다.",
+        "krv": null,
+        "esv": "For the mind that is set on the flesh is hostile to God, for it does not submit to God’s law; indeed, it cannot."
+      }
+    },
+    {
+      "id": "rom8-8",
+      "ref": "로마서 8:8",
+      "week": 11,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:8",
+      "texts": {
+        "woorimal": "육신 안에 사는 사람들은 하나님을 기쁘시게 할 수 없습니다.",
+        "krv": null,
+        "esv": "Those who are in the flesh cannot please God."
+      }
+    },
+    {
+      "id": "rom8-9",
+      "ref": "로마서 8:9",
+      "week": 11,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:9",
+      "texts": {
+        "woorimal": "그러나 하나님의 영이 여러분 안에 거하시면 여러분은 육신에 있지 않고 성령 안에 있습니다. 누구든지 그리스도의 영이 없으면 그리스도의 사람이 아닙니다.",
+        "krv": null,
+        "esv": "You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of Christ does not belong to him."
+      }
+    },
+    {
+      "id": "rom8-10",
+      "ref": "로마서 8:10",
+      "week": 11,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:10",
+      "texts": {
+        "woorimal": "그러나 그리스도가 여러분 안에 계시다면 몸은 죄로 인해 죽으나 영은 의로 인해 살아 있습니다.",
+        "krv": null,
+        "esv": "But if Christ is in you, although the body is dead because of sin, the Spirit is life because of righteousness."
+      }
+    },
+    {
+      "id": "rom8-11",
+      "ref": "로마서 8:11",
+      "week": 12,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:11",
+      "texts": {
+        "woorimal": "예수를 죽은 사람 가운데서 살리신 분의 영이 여러분 안에 거하시면, 그리스도 예수를 죽은 사람 가운데서 살리신 분께서 여러분 안에 거하시는 자기 영으로 인해 여러분의 죽을 몸도 살리실 것입니다.",
+        "krv": null,
+        "esv": "If the Spirit of him who raised Jesus from the dead dwells in you, he who raised Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in you."
+      }
+    },
+    {
+      "id": "rom8-12",
+      "ref": "로마서 8:12",
+      "week": 12,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:12",
+      "texts": {
+        "woorimal": "그러므로 형제들이여, 우리는 육신을 따라 살아야 하는 육신에 빚진 사람이 아닙니다.",
+        "krv": null,
+        "esv": "So then, brothers, we are debtors, not to the flesh, to live according to the flesh."
+      }
+    },
+    {
+      "id": "rom8-13",
+      "ref": "로마서 8:13",
+      "week": 12,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:13",
+      "texts": {
+        "woorimal": "만일 여러분이 육신을 따라 살면 반드시 죽을 것이지만 성령으로 몸의 행실을 죽이면 살 것입니다.",
+        "krv": null,
+        "esv": "For if you live according to the flesh you will die, but if by the Spirit you put to death the deeds of the body, you will live."
+      }
+    },
+    {
+      "id": "rom8-14",
+      "ref": "로마서 8:14",
+      "week": 12,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:14",
+      "texts": {
+        "woorimal": "누구든지 하나님의 영으로 인도를 받는 사람들은 하나님의 아들들입니다.",
+        "krv": null,
+        "esv": "For all who are led by the Spirit of God are sons of God."
+      }
+    },
+    {
+      "id": "rom8-15",
+      "ref": "로마서 8:15",
+      "week": 12,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:15",
+      "texts": {
+        "woorimal": "여러분은 다시 두려움에 이르게 하는 종의 영을 받지 않고 양자의 영을 받았습니다. 우리는 그 영으로 '아바 아버지'라고 부릅니다.",
+        "krv": null,
+        "esv": "For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, “Abba! Father!”"
+      }
+    },
+    {
+      "id": "rom8-16",
+      "ref": "로마서 8:16",
+      "week": 12,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:16",
+      "texts": {
+        "woorimal": "성령은 친히 우리의 영과 더불어 우리가 하나님의 자녀임을 증언합니다.",
+        "krv": null,
+        "esv": "The Spirit himself bears witness with our spirit that we are children of God,"
+      }
+    },
+    {
+      "id": "rom8-17",
+      "ref": "로마서 8:17",
+      "week": 12,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:17",
+      "texts": {
+        "woorimal": "우리가 자녀이면 또한 상속자입니다. 우리가 그리스도와 함께 영광을 받기 위해 그분과 더불어 고난을 받으면 우리는 하나님의 상속자요, 그리스도와 함께 상속자가 됩니다.",
+        "krv": null,
+        "esv": "and if children, then heirs—heirs of God and fellow heirs with Christ, provided we suffer with him in order that we may also be glorified with him."
+      }
+    },
+    {
+      "id": "rom8-18",
+      "ref": "로마서 8:18",
+      "week": 12,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:18",
+      "texts": {
+        "woorimal": "현재의 고난은 앞으로 우리에게 나타날 영광과 족히 비교할 수 없다고 생각합니다.",
+        "krv": null,
+        "esv": "For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us."
+      }
+    },
+    {
+      "id": "rom8-19",
+      "ref": "로마서 8:19",
+      "week": 12,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:19",
+      "texts": {
+        "woorimal": "피조물은 하나님의 아들들이 나타나기를 고대하고 있습니다.",
+        "krv": null,
+        "esv": "For the creation waits with eager longing for the revealing of the sons of God."
+      }
+    },
+    {
+      "id": "rom8-20",
+      "ref": "로마서 8:20",
+      "week": 12,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:20",
+      "texts": {
+        "woorimal": "피조물이 허무한 데 굴복하게 된 것은 자신의 뜻이 아니라 오직 굴복하게 하시는 분으로 인한 것입니다. 그러나 피조물도 소망 가운데 있으니",
+        "krv": null,
+        "esv": "For the creation was subjected to futility, not willingly, but because of him who subjected it, in hope"
+      }
+    },
+    {
+      "id": "rom8-21",
+      "ref": "로마서 8:21",
+      "week": 13,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:21",
+      "texts": {
+        "woorimal": "이는 피조물 자신도 썩어짐의 종노릇하는 데서 벗어나 하나님의 자녀가 누릴 영광의 자유에 이를 것이기 때문입니다.",
+        "krv": null,
+        "esv": "that the creation itself will be set free from its bondage to corruption and obtain the freedom of the glory of the children of God."
+      }
+    },
+    {
+      "id": "rom8-22",
+      "ref": "로마서 8:22",
+      "week": 13,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:22",
+      "texts": {
+        "woorimal": "우리는 모든 피조물이 지금까지 함께 탄식하며 함께 해산의 고통을 겪고 있다는 것을 알고 있습니다.",
+        "krv": null,
+        "esv": "For we know that the whole creation has been groaning together in the pains of childbirth until now."
+      }
+    },
+    {
+      "id": "rom8-23",
+      "ref": "로마서 8:23",
+      "week": 13,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:23",
+      "texts": {
+        "woorimal": "그뿐 아니라 또한 성령의 첫 열매를 가진 우리조차도 속으로 탄식하며 양자 됨, 곧 우리 몸의 구속을 기다리고 있습니다.",
+        "krv": null,
+        "esv": "And not only the creation, but we ourselves, who have the firstfruits of the Spirit, groan inwardly as we wait eagerly for adoption as sons, the redemption of our bodies."
+      }
+    },
+    {
+      "id": "rom8-24",
+      "ref": "로마서 8:24",
+      "week": 13,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:24",
+      "texts": {
+        "woorimal": "이는 우리가 이 소망 가운데 구원을 받았기 때문입니다. 그러나 눈에 보이는 소망은 소망이 아닙니다. 보이는 것을 누가 소망하겠습니까?",
+        "krv": null,
+        "esv": "For in this hope we were saved. Now hope that is seen is not hope. For who hopes for what he sees?"
+      }
+    },
+    {
+      "id": "rom8-25",
+      "ref": "로마서 8:25",
+      "week": 13,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:25",
+      "texts": {
+        "woorimal": "만일 우리가 보지 못하는 것을 소망한다면 참고 기다려야 합니다.",
+        "krv": null,
+        "esv": "But if we hope for what we do not see, we wait for it with patience."
+      }
+    },
+    {
+      "id": "rom8-26",
+      "ref": "로마서 8:26",
+      "week": 13,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:26",
+      "texts": {
+        "woorimal": "성령께서도 우리의 연약함을 도와주십니다. 우리는 마땅히 무엇을 기도해야 할지 알지 못하지만 오직 성령께서 친히 말로 할 수 없는 탄식으로 우리를 위해 간구하십니다.",
+        "krv": null,
+        "esv": "Likewise the Spirit helps us in our weakness. For we do not know what to pray for as we ought, but the Spirit himself intercedes for us with groanings too deep for words."
+      }
+    },
+    {
+      "id": "rom8-27",
+      "ref": "로마서 8:27",
+      "week": 13,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:27",
+      "texts": {
+        "woorimal": "마음을 살피시는 분께서 성령의 생각이 무엇인지 아십니다. 이는 성령께서 하나님의 뜻을 따라 성도를 위해 간구하시기 때문입니다.",
+        "krv": null,
+        "esv": "And he who searches hearts knows what is the mind of the Spirit, because the Spirit intercedes for the saints according to the will of God."
+      }
+    },
+    {
+      "id": "rom8-28",
+      "ref": "로마서 8:28",
+      "week": 13,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:28",
+      "texts": {
+        "woorimal": "우리는 하나님을 사랑하는 사람들, 곧 그분의 뜻을 따라 부르심을 받은 사람들에게는 모든 것이 합력해 선을 이루는 줄을 압니다.",
+        "krv": null,
+        "esv": "And we know that for those who love God all things work together for good, for those who are called according to his purpose."
+      }
+    },
+    {
+      "id": "rom8-29",
+      "ref": "로마서 8:29",
+      "week": 13,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:29",
+      "texts": {
+        "woorimal": "하나님께서는 미리 아신 사람들을 자기 아들의 형상을 닮게 하시려고 또한 미리 정하셨습니다. 이는 그 아들이 많은 형제들 가운데 맏아들이 되게 하시기 위함입니다.",
+        "krv": null,
+        "esv": "For those whom he foreknew he also predestined to be conformed to the image of his Son, in order that he might be the firstborn among many brothers."
+      }
+    },
+    {
+      "id": "rom8-30",
+      "ref": "로마서 8:30",
+      "week": 14,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:30",
+      "texts": {
+        "woorimal": "하나님께서는 미리 정하신 그들을 또한 부르시고 부르신 그들을 또한 의롭다 하시고 의롭다 하신 그들을 또한 영화롭게 하셨습니다.",
+        "krv": null,
+        "esv": "And those whom he predestined he also called, and those whom he called he also justified, and those whom he justified he also glorified."
+      }
+    },
+    {
+      "id": "rom8-31",
+      "ref": "로마서 8:31",
+      "week": 14,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:31",
+      "texts": {
+        "woorimal": "그러면 이 일에 대해 우리가 무슨 말을 하겠습니까? 하나님께서 우리를 위하시면 누가 우리를 대적하겠습니까?",
+        "krv": null,
+        "esv": "What then shall we say to these things? If God is for us, who can be against us?"
+      }
+    },
+    {
+      "id": "rom8-32",
+      "ref": "로마서 8:32",
+      "week": 14,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:32",
+      "texts": {
+        "woorimal": "자기 아들을 아끼지 않으시고 우리 모두를 위해 내어 주신 분께서 어떻게 아들과 함께 모든 것을 우리에게 은혜로 주지 않으시겠습니까?",
+        "krv": null,
+        "esv": "He who did not spare his own Son but gave him up for us all, how will he not also with him graciously give us all things?"
+      }
+    },
+    {
+      "id": "rom8-33",
+      "ref": "로마서 8:33",
+      "week": 14,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:33",
+      "texts": {
+        "woorimal": "누가 하나님께서 택하신 자들을 고소할 수 있겠습니까? 의롭다고 인정하신 분은 하나님이십니다.",
+        "krv": null,
+        "esv": "Who shall bring any charge against God’s elect? It is God who justifies."
+      }
+    },
+    {
+      "id": "rom8-34",
+      "ref": "로마서 8:34",
+      "week": 14,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:34",
+      "texts": {
+        "woorimal": "누가 정죄하겠습니까? 죽었을 뿐 아니라 살리심을 받으신 분은 그리스도 예수이십니다. 그분은 하나님 오른편에 계시며 우리를 위해 간구하십니다.",
+        "krv": null,
+        "esv": "Who is to condemn? Christ Jesus is the one who died—more than that, who was raised—who is at the right hand of God, who indeed is interceding for us."
+      }
+    },
+    {
+      "id": "rom8-35",
+      "ref": "로마서 8:35",
+      "week": 14,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:35",
+      "texts": {
+        "woorimal": "누가 우리를 그리스도의 사랑에서 끊을 수 있겠습니까? 환난이나 곤고나 핍박이나 배고픔이나 헐벗음이나 위험이나 칼이겠습니까?",
+        "krv": null,
+        "esv": "Who shall separate us from the love of Christ? Shall tribulation, or distress, or persecution, or famine, or nakedness, or danger, or sword?"
+      }
+    },
+    {
+      "id": "rom8-36",
+      "ref": "로마서 8:36",
+      "week": 14,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:36",
+      "texts": {
+        "woorimal": "기록되기를 \"우리가 종일 주를 위해 죽임을 당하며 도살할 양같이 여김을 받았다\" 라고 한 것과 같습니다.",
+        "krv": null,
+        "esv": "As it is written, “For your sake we are being killed all the day long; we are regarded as sheep to be slaughtered.”"
+      }
+    },
+    {
+      "id": "rom8-37",
+      "ref": "로마서 8:37",
+      "week": 14,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:37",
+      "texts": {
+        "woorimal": "그러나 이 모든 일에 우리를 사랑하시는 분으로 인해 우리가 넉넉히 이깁니다.",
+        "krv": null,
+        "esv": "No, in all these things we are more than conquerors through him who loved us."
+      }
+    },
+    {
+      "id": "rom8-38",
+      "ref": "로마서 8:38",
+      "week": 14,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:38",
+      "texts": {
+        "woorimal": "나는 확신합니다. 죽음이나 생명도, 천사들이나 악마들도, 현재 일이나 장래 일이나 어떤 능력도,",
+        "krv": null,
+        "esv": "For I am sure that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers,"
+      }
+    },
+    {
+      "id": "rom8-39",
+      "ref": "로마서 8:39",
+      "week": 14,
+      "group": "로마서 8장",
+      "esvQuery": "Romans 8:39",
+      "texts": {
+        "woorimal": "높음이나 깊음이나 다른 어떤 피조물도 그리스도 예수 우리 주 안에 있는 하나님의 사랑에서 우리를 끊을 수 없습니다.",
+        "krv": null,
+        "esv": "nor height nor depth, nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord."
+      }
+    },
+    {
+      "id": "creed-1",
+      "ref": "사도신경 (1/3)",
+      "week": 4,
+      "group": "사도신경",
+      "esvQuery": null,
+      "texts": {
+        "woorimal": "나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.",
+        "krv": null,
+        "esv": null
+      }
+    },
+    {
+      "id": "creed-2",
+      "ref": "사도신경 (2/3)",
+      "week": 4,
+      "group": "사도신경",
+      "esvQuery": null,
+      "texts": {
+        "woorimal": "나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다. 그는 성령으로 잉태되어 동정녀 마리아에게서 나시고, 본디오 빌라도가 다스릴 때 고난을 받아 십자가에 못 박혀 죽으시고, 장사된 지 사흘만에 죽은 자 가운데서 다시 살아 나셨으며, 하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가, 거기로부터 살아있는 자와 죽은 자를 심판하러 오십니다.",
+        "krv": null,
+        "esv": null
+      }
+    },
+    {
+      "id": "creed-3",
+      "ref": "사도신경 (3/3)",
+      "week": 4,
+      "group": "사도신경",
+      "esvQuery": null,
+      "texts": {
+        "woorimal": "나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와, 죄를 용서 받는 것과, 몸의 부활과, 영생을 믿습니다. 아멘.",
+        "krv": null,
+        "esv": null
+      }
+    },
+    {
+      "id": "ten-0",
+      "ref": "출애굽기 20:2 (서문)",
+      "week": 5,
+      "group": "십계명",
+      "esvQuery": "Exodus 20:2",
+      "texts": {
+        "woorimal": "나는 너를 이집트에서, 종살이하던 집에서 이끌어 낸 네 하나님 여호와다.",
+        "krv": null,
+        "esv": "“I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery."
+      }
+    },
+    {
+      "id": "ten-1",
+      "ref": "출애굽기 20:3 (제1계명)",
+      "week": 5,
+      "group": "십계명",
+      "esvQuery": "Exodus 20:3",
+      "texts": {
+        "woorimal": "너는 내 앞에서 다른 어떤 신도 없게 하여라.",
+        "krv": null,
+        "esv": "“You shall have no other gods before me."
+      }
+    },
+    {
+      "id": "ten-2",
+      "ref": "출애굽기 20:4-6 (제2계명)",
+      "week": 5,
+      "group": "십계명",
+      "esvQuery": "Exodus 20:4-6",
+      "texts": {
+        "woorimal": "너는 너 자신을 위해 하늘에 있는 것이나 땅에 있는 것이나 물속에 있는 것이나 무슨 형태로든 우상을 만들지 마라. 너는 그것들에게 절하거나 예배하지 마라. 네 하나님 나 여호와는 질투하는 하나님이니 나를 미워하는 자들에 대해서는 아버지의 죄를 그 자식에게 갚되 3, 4대까지 갚고 나를 사랑하고 내 계명을 지키는 자들에게는 천대까지 사랑을 베푼다.",
+        "krv": null,
+        "esv": "“You shall not make for yourself a carved image, or any likeness of anything that is in heaven above, or that is in the earth beneath, or that is in the water under the earth. You shall not bow down to them or serve them, for I the LORD your God am a jealous God, visiting the iniquity of the fathers on the children to the third and fourth generation of those who hate me, but showing steadfast love to thousands of those who love me and keep my commandments."
+      }
+    },
+    {
+      "id": "ten-3",
+      "ref": "출애굽기 20:7 (제3계명)",
+      "week": 5,
+      "group": "십계명",
+      "esvQuery": "Exodus 20:7",
+      "texts": {
+        "woorimal": "너는 네 하나님 여호와의 이름을 함부로 부르지 마라. 여호와는 그 이름을 헛되이 받고 함부로 부르는 자들을 죄 없다 하지 않으실 것이다.",
+        "krv": null,
+        "esv": "“You shall not take the name of the LORD your God in vain, for the LORD will not hold him guiltless who takes his name in vain."
+      }
+    },
+    {
+      "id": "ten-4",
+      "ref": "출애굽기 20:8-11 (제4계명)",
+      "week": 5,
+      "group": "십계명",
+      "esvQuery": "Exodus 20:8-11",
+      "texts": {
+        "woorimal": "너는 안식일을 기억하여 거룩하게 지켜라. 6일 동안은 네가 수고하며 네 일을 할 것이요, 일곱째 날은 네 하나님 여호와의 안식일이니 너나 네 아들딸이나 네 남녀종들이나 네 가축들이나 네 문안에 있는 나그네나 할 것 없이 아무 일도 하지 마라. 여호와가 6일 동안 하늘과 땅과 바다와 그 안에 있는 모든 것을 만들고 일곱째 날에는 쉬었기 때문이다. 그러므로 여호와가 안식일을 복 주고 거룩하게 했다.",
+        "krv": null,
+        "esv": "“Remember the Sabbath day, to keep it holy. Six days you shall labor, and do all your work, but the seventh day is a Sabbath to the LORD your God. On it you shall not do any work, you, or your son, or your daughter, your male servant, or your female servant, or your livestock, or the sojourner who is within your gates. For in six days the LORD made the heavens and the earth, the sea, and all that is in them, and rested on the seventh day. Therefore the LORD blessed the Sabbath day and made it holy."
+      }
+    },
+    {
+      "id": "ten-5",
+      "ref": "출애굽기 20:12 (제5계명)",
+      "week": 5,
+      "group": "십계명",
+      "esvQuery": "Exodus 20:12",
+      "texts": {
+        "woorimal": "네 부모를 공경하여라. 그러면 네 하나님 여호와가 네게 준 땅에서 네가 오래 살 것이다.",
+        "krv": null,
+        "esv": "“Honor your father and your mother, that your days may be long in the land that the LORD your God is giving you."
+      }
+    },
+    {
+      "id": "ten-6",
+      "ref": "출애굽기 20:13 (제6계명)",
+      "week": 5,
+      "group": "십계명",
+      "esvQuery": "Exodus 20:13",
+      "texts": {
+        "woorimal": "살인하지 마라.",
+        "krv": null,
+        "esv": "“You shall not murder."
+      }
+    },
+    {
+      "id": "ten-7",
+      "ref": "출애굽기 20:14 (제7계명)",
+      "week": 5,
+      "group": "십계명",
+      "esvQuery": "Exodus 20:14",
+      "texts": {
+        "woorimal": "간음하지 마라.",
+        "krv": null,
+        "esv": "“You shall not commit adultery."
+      }
+    },
+    {
+      "id": "ten-8",
+      "ref": "출애굽기 20:15 (제8계명)",
+      "week": 5,
+      "group": "십계명",
+      "esvQuery": "Exodus 20:15",
+      "texts": {
+        "woorimal": "도둑질하지 마라.",
+        "krv": null,
+        "esv": "“You shall not steal."
+      }
+    },
+    {
+      "id": "ten-9",
+      "ref": "출애굽기 20:16 (제9계명)",
+      "week": 5,
+      "group": "십계명",
+      "esvQuery": "Exodus 20:16",
+      "texts": {
+        "woorimal": "네 이웃에 대해 위증하지 마라.",
+        "krv": null,
+        "esv": "“You shall not bear false witness against your neighbor."
+      }
+    },
+    {
+      "id": "ten-10",
+      "ref": "출애굽기 20:17 (제10계명)",
+      "week": 5,
+      "group": "십계명",
+      "esvQuery": "Exodus 20:17",
+      "texts": {
+        "woorimal": "네 이웃의 집을 탐내지 마라. 네 이웃의 아내나 그의 남종이나 여종이나 그의 소나 나귀나 어떤 것이라도 네 이웃의 것은 탐내지 마라.",
+        "krv": null,
+        "esv": "“You shall not covet your neighbor’s house; you shall not covet your neighbor’s wife, or his male servant, or his female servant, or his ox, or his donkey, or anything that is your neighbor’s.”"
+      }
+    },
+    {
+      "id": "mt6-5",
+      "ref": "마태복음 6:5",
+      "week": 6,
+      "group": "주기도문",
+      "esvQuery": "Matthew 6:5",
+      "texts": {
+        "woorimal": "너희는 기도할 때 위선자들처럼 하지 말라. 그들은 사람들에게 보이려고 회당이나 길모퉁이에 서서 기도하기를 좋아한다. 내가 진실로 너희에게 말한다. 그들은 이미 자기 상을 다 받았다.",
+        "krv": null,
+        "esv": "“And when you pray, you must not be like the hypocrites. For they love to stand and pray in the synagogues and at the street corners, that they may be seen by others. Truly, I say to you, they have received their reward."
+      }
+    },
+    {
+      "id": "mt6-6",
+      "ref": "마태복음 6:6",
+      "week": 6,
+      "group": "주기도문",
+      "esvQuery": "Matthew 6:6",
+      "texts": {
+        "woorimal": "너는 기도할 때 방에 들어가 문을 닫고 은밀하게 계시는 네 아버지께 기도하여라. 그러면 은밀하게 계셔서 보시는 네 아버지께서 네게 갚아 주실 것이다.",
+        "krv": null,
+        "esv": "But when you pray, go into your room and shut the door and pray to your Father who is in secret. And your Father who sees in secret will reward you."
+      }
+    },
+    {
+      "id": "mt6-7",
+      "ref": "마태복음 6:7-8",
+      "week": 6,
+      "group": "주기도문",
+      "esvQuery": "Matthew 6:7-8",
+      "texts": {
+        "woorimal": "또 기도할 때는 이방 사람들처럼 빈말을 반복하지 마라. 그들은 말을 많이 해야 아버지께서 기도를 들어 주실 거라고 생각한다. 너희는 이방 사람들처럼 기도하지 말라. 너희 아버지께서는 너희가 구하기도 전에 무엇이 필요한지 아시는 분이다.",
+        "krv": null,
+        "esv": "“And when you pray, do not heap up empty phrases as the Gentiles do, for they think that they will be heard for their many words. Do not be like them, for your Father knows what you need before you ask him."
+      }
+    },
+    {
+      "id": "mt6-9",
+      "ref": "마태복음 6:9",
+      "week": 6,
+      "group": "주기도문",
+      "esvQuery": "Matthew 6:9",
+      "texts": {
+        "woorimal": "그러므로 이렇게 기도하라. 하늘에 계신 우리 아버지, 주의 이름을 거룩하게 하시며",
+        "krv": null,
+        "esv": "Pray then like this: “Our Father in heaven, hallowed be your name."
+      }
+    },
+    {
+      "id": "mt6-10",
+      "ref": "마태복음 6:10",
+      "week": 6,
+      "group": "주기도문",
+      "esvQuery": "Matthew 6:10",
+      "texts": {
+        "woorimal": "주의 나라가 임하게 하시고 주의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.",
+        "krv": null,
+        "esv": "Your kingdom come, your will be done, on earth as it is in heaven."
+      }
+    },
+    {
+      "id": "mt6-11",
+      "ref": "마태복음 6:11",
+      "week": 6,
+      "group": "주기도문",
+      "esvQuery": "Matthew 6:11",
+      "texts": {
+        "woorimal": "오늘 우리에게 꼭 필요한 양식을 내려 주시고",
+        "krv": null,
+        "esv": "Give us this day our daily bread,"
+      }
+    },
+    {
+      "id": "mt6-12",
+      "ref": "마태복음 6:12",
+      "week": 6,
+      "group": "주기도문",
+      "esvQuery": "Matthew 6:12",
+      "texts": {
+        "woorimal": "우리가 우리에게 죄지은 자를 용서한 것같이 우리 죄도 용서해 주소서.",
+        "krv": null,
+        "esv": "and forgive us our debts, as we also have forgiven our debtors."
+      }
+    },
+    {
+      "id": "mt6-13",
+      "ref": "마태복음 6:13",
+      "week": 6,
+      "group": "주기도문",
+      "esvQuery": "Matthew 6:13",
+      "texts": {
+        "woorimal": "그리고 우리를 시험에 들지 않게 하시고 악에서 구하소서. (나라와 권세와 영광이 영원토록 아버지께 있습니다. 아멘.)",
+        "krv": null,
+        "esv": "And lead us not into temptation, but deliver us from evil."
+      }
+    },
+    {
+      "id": "topic-1",
+      "ref": "갈라디아서 2:20",
+      "week": 7,
+      "group": "주제별 · 중심 되신 그리스도",
+      "esvQuery": "Galatians 2:20",
+      "texts": {
+        "woorimal": "나는 그리스도와 함께 십자가에 못 박혔습니다. 그러므로 이제 더 이상 내가 사는 것이 아니라 내 안에 그리스도께서 사시는 것입니다. 지금 내가 육체 안에 사는 것은 나를 사랑하셔서 나를 위해 자신의 몸을 내 주신 하나님의 아들을 믿는 믿음으로 사는 것입니다.",
+        "krv": null,
+        "esv": "I have been crucified with Christ. It is no longer I who live, but Christ who lives in me. And the life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me."
+      }
+    },
+    {
+      "id": "topic-2",
+      "ref": "요한복음 15:5",
+      "week": 7,
+      "group": "주제별 · 중심 되신 그리스도",
+      "esvQuery": "John 15:5",
+      "texts": {
+        "woorimal": "나는 포도나무요, 너희는 가지다. 그가 내 안에 있고 내가 그 안에 있으면 그 사람은 많은 열매를 맺는다. 나를 떠나서는 너희가 아무것도 할 수 없다.",
+        "krv": null,
+        "esv": "I am the vine; you are the branches. Whoever abides in me and I in him, he it is that bears much fruit, for apart from me you can do nothing."
+      }
+    },
+    {
+      "id": "topic-3",
+      "ref": "요한일서 5:13",
+      "week": 7,
+      "group": "주제별 · 구원의 확신",
+      "esvQuery": "1 John 5:13",
+      "texts": {
+        "woorimal": "내가 하나님의 아들의 이름을 믿는 여러분에게 이것들을 쓴 것은 여러분이 영원한 생명을 갖고 있다는 것을 알게 하기 위함입니다.",
+        "krv": null,
+        "esv": "I write these things to you who believe in the name of the Son of God, that you may know that you have eternal life."
+      }
+    },
+    {
+      "id": "topic-4",
+      "ref": "요한복음 5:24",
+      "week": 7,
+      "group": "주제별 · 구원의 확신",
+      "esvQuery": "John 5:24",
+      "texts": {
+        "woorimal": "내가 진실로 진실로 너희에게 말한다. 누구든지 내 말을 듣고 나를 보내신 분을 믿는 사람은 영생이 있고 심판을 받지 않는다. 그는 죽음에서 생명으로 옮겨졌다.",
+        "krv": null,
+        "esv": "Truly, truly, I say to you, whoever hears my word and believes him who sent me has eternal life. He does not come into judgment, but has passed from death to life."
+      }
+    },
+    {
+      "id": "topic-5",
+      "ref": "역대상 29:11",
+      "week": 7,
+      "group": "주제별 · 하나님의 속성",
+      "esvQuery": "1 Chronicles 29:11",
+      "texts": {
+        "woorimal": "여호와여, 위대함과 능력과 영광과 승리와 위엄이 다 주의 것입니다. 하늘과 땅에 있는 모든 것이 다 주의 것입니다. 여호와여, 나라도 주의 것입니다. 주는 높으셔서 모든 것을 다스리시며 세상 모든 것의 머리이십니다.",
+        "krv": null,
+        "esv": "Yours, O LORD, is the greatness and the power and the glory and the victory and the majesty, for all that is in the heavens and in the earth is yours. Yours is the kingdom, O LORD, and you are exalted as head above all."
+      }
+    },
+    {
+      "id": "topic-6",
+      "ref": "시편 36:5-6",
+      "week": 7,
+      "group": "주제별 · 하나님의 속성",
+      "esvQuery": "Psalm 36:5-6",
+      "texts": {
+        "woorimal": "오 여호와여, 주의 인자하심이 하늘에 있고 주의 신실하심이 구름까지 닿습니다. 주의 의는 거대한 산과 같고 주의 판단은 크고 깊습니다. 오 여호와여, 주께서 사람과 동물을 모두 돌보십니다.",
+        "krv": null,
+        "esv": "Your steadfast love, O LORD, extends to the heavens, your faithfulness to the clouds. Your righteousness is like the mountains of God; your judgments are like the great deep; man and beast you save, O LORD."
+      }
+    },
+    {
+      "id": "topic-7",
+      "ref": "디모데후서 3:16-17",
+      "week": 8,
+      "group": "주제별 · 성경",
+      "esvQuery": "2 Timothy 3:16-17",
+      "texts": {
+        "woorimal": "모든 성경은 하나님의 감동으로 된 것으로 교훈과 책망과 바르게 함과 의로 교육하기에 유익하니 이는 하나님의 사람으로 모든 선한 일을 위해 온전히 준비되게 한다.",
+        "krv": null,
+        "esv": "All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work."
+      }
+    },
+    {
+      "id": "topic-8",
+      "ref": "베드로전서 2:2",
+      "week": 8,
+      "group": "주제별 · 성경",
+      "esvQuery": "1 Peter 2:2",
+      "texts": {
+        "woorimal": "갓난아기들같이 신령하고 순전한 젖을 사모하십시오. 이는 여러분이 구원에 이르도록 자라게 하려는 것입니다.",
+        "krv": null,
+        "esv": "Like newborn infants, long for the pure spiritual milk, that by it you may grow up into salvation—"
+      }
+    },
+    {
+      "id": "topic-9",
+      "ref": "요한복음 15:7",
+      "week": 8,
+      "group": "주제별 · 기도",
+      "esvQuery": "John 15:7",
+      "texts": {
+        "woorimal": "만일 너희가 내 안에 있고 내 말이 너희 안에 있으면 너희가 원하는 것이 무엇이든지 구하라. 그러면 그대로 이루어질 것이다.",
+        "krv": null,
+        "esv": "If you abide in me, and my words abide in you, ask whatever you wish, and it will be done for you."
+      }
+    },
+    {
+      "id": "topic-10",
+      "ref": "빌립보서 4:6-7",
+      "week": 8,
+      "group": "주제별 · 기도",
+      "esvQuery": "Philippians 4:6-7",
+      "texts": {
+        "woorimal": "아무것도 염려하지 말고 오직 모든 일에 기도와 간구로 여러분이 구할 것을 하나님께 감사함으로 아뢰십시오. 그리하면 모든 생각을 뛰어넘는 하나님의 평강이 그리스도 예수 안에서 여러분의 마음과 생각을 지켜 주실 것입니다.",
+        "krv": null,
+        "esv": "do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus."
+      }
+    },
+    {
+      "id": "topic-11",
+      "ref": "로마서 12:4-5",
+      "week": 8,
+      "group": "주제별 · 교제",
+      "esvQuery": "Romans 12:4-5",
+      "texts": {
+        "woorimal": "우리가 한 몸에 많은 지체를 가졌으나 모든 지체가 같은 기능을 하는 것이 아닙니다. 이와 같이 우리 많은 사람들도 그리스도 안에서 한 몸을 이루었고 각 사람은 서로 지체가 됐습니다.",
+        "krv": null,
+        "esv": "For as in one body we have many members, and the members do not all have the same function, so we, though many, are one body in Christ, and individually members one of another."
+      }
+    },
+    {
+      "id": "topic-12",
+      "ref": "요한복음 13:34-35",
+      "week": 8,
+      "group": "주제별 · 교제",
+      "esvQuery": "John 13:34-35",
+      "texts": {
+        "woorimal": "내가 너희에게 새 계명을 준다. 서로 사랑하라. 내가 너희를 사랑한 것같이 너희도 서로 사랑하라. 너희가 서로 사랑하면 이로써 모든 사람들이 너희가 내 제자임을 알게 될 것이다.\"",
+        "krv": null,
+        "esv": "A new commandment I give to you, that you love one another: just as I have loved you, you also are to love one another. By this all people will know that you are my disciples, if you have love for one another.”"
+      }
+    },
+    {
+      "id": "topic-13",
+      "ref": "로마서 1:16",
+      "week": 9,
+      "group": "주제별 · 전도",
+      "esvQuery": "Romans 1:16",
+      "texts": {
+        "woorimal": "나는 복음을 부끄러워하지 않습니다. 이 복음은 모든 믿는 사람들에게 구원을 주시는 하나님의 능력이기 때문입니다. 먼저는 유대 사람에게요, 다음으로는 그리스 사람에게입니다.",
+        "krv": null,
+        "esv": "For I am not ashamed of the gospel, for it is the power of God for salvation to everyone who believes, to the Jew first and also to the Greek."
+      }
+    },
+    {
+      "id": "topic-14",
+      "ref": "베드로전서 3:15-16",
+      "week": 9,
+      "group": "주제별 · 전도",
+      "esvQuery": "1 Peter 3:15-16",
+      "texts": {
+        "woorimal": "오직 여러분의 마음에 그리스도를 주로 삼아 거룩하게 하고 여러분이 가진 소망에 관한 이유를 묻는 모든 사람에게 대답할 것을 항상 준비하되 온유와 두려움으로 하고 선한 양심을 가지십시오. 이는 여러분이 비방을 받을 때 그리스도 안에서 행한 여러분의 선한 행실을 비방하는 사람들로 하여금 수치를 당하게 하려는 것입니다.",
+        "krv": null,
+        "esv": "but in your hearts honor Christ the Lord as holy, always being prepared to make a defense to anyone who asks you for a reason for the hope that is in you; yet do it with gentleness and respect, having a good conscience, so that, when you are slandered, those who revile your good behavior in Christ may be put to shame."
+      }
+    },
+    {
+      "id": "topic-15",
+      "ref": "에베소서 5:18",
+      "week": 9,
+      "group": "주제별 · 성령 충만한 삶",
+      "esvQuery": "Ephesians 5:18",
+      "texts": {
+        "woorimal": "또한 술에 취하지 마십시오. 잘못하면 방탕에 빠지기 쉽습니다. 오히려 성령으로 충만하게 되십시오.",
+        "krv": null,
+        "esv": "And do not get drunk with wine, for that is debauchery, but be filled with the Spirit,"
+      }
+    },
+    {
+      "id": "topic-16",
+      "ref": "갈라디아서 5:22-23",
+      "week": 9,
+      "group": "주제별 · 성령 충만한 삶",
+      "esvQuery": "Galatians 5:22-23",
+      "texts": {
+        "woorimal": "그러나 성령의 열매는 사랑과 기쁨과 화평과 오래 참음과 친절과 선함과 신실함과 온유와 절제입니다. 이런 것들을 금지할 율법은 없습니다.",
+        "krv": null,
+        "esv": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law."
+      }
+    },
+    {
+      "id": "topic-17",
+      "ref": "고린도전서 10:13",
+      "week": 10,
+      "group": "주제별 · 시험을 이기는 삶",
+      "esvQuery": "1 Corinthians 10:13",
+      "texts": {
+        "woorimal": "여러분은 사람이 감당할 수 없는 시험을 당한 적이 없습니다. 하나님은 신실하셔서 여러분이 감당치 못할 시험은 허락하지 않으시며 시험을 당할 때도 피할 길을 마련해 주셔서 여러분이 능히 감당할 수 있게 하십니다.",
+        "krv": null,
+        "esv": "No temptation has overtaken you that is not common to man. God is faithful, and he will not let you be tempted beyond your ability, but with the temptation he will also provide the way of escape, that you may be able to endure it."
+      }
+    },
+    {
+      "id": "topic-18",
+      "ref": "야고보서 1:14-15",
+      "week": 10,
+      "group": "주제별 · 시험을 이기는 삶",
+      "esvQuery": "James 1:14-15",
+      "texts": {
+        "woorimal": "각 사람이 시험을 당하는 것은 자신의 욕심에 이끌려 유혹에 빠지기 때문입니다. 욕심이 잉태해 죄를 낳고 죄가 자라 사망을 낳습니다.",
+        "krv": null,
+        "esv": null
+      }
+    },
+    {
+      "id": "topic-19",
+      "ref": "로마서 12:1",
+      "week": 10,
+      "group": "주제별 · 순종하는 삶",
+      "esvQuery": "Romans 12:1",
+      "texts": {
+        "woorimal": "그러므로 형제들이여, 내가 하나님의 자비하심으로 여러분에게 권합니다. 여러분의 몸을 하나님께서 기뻐하시는 거룩한 산 제물로 드리십시오. 이것이 여러분이 드릴 영적 예배입니다.",
+        "krv": null,
+        "esv": null
+      }
+    },
+    {
+      "id": "topic-20",
+      "ref": "누가복음 9:23-24",
+      "week": 10,
+      "group": "주제별 · 순종하는 삶",
+      "esvQuery": "Luke 9:23-24",
+      "texts": {
+        "woorimal": "그러고는 그들 모두에게 말씀하셨습니다. \"누구든지 나를 따르려면 자기를 부인하고 날마다 자기 십자가를 지고 따라야 한다. 누구든지 자기 생명을 구하려는 사람은 잃을 것이요, 누구든지 나를 위해 자기 생명을 잃는 사람은 구하게 될 것이다.",
+        "krv": null,
+        "esv": null
+      }
+    },
+    {
+      "id": "topic-21",
+      "ref": "베드로전서 2:9",
+      "week": 10,
+      "group": "주제별 · 사역하는 삶",
+      "esvQuery": "1 Peter 2:9",
+      "texts": {
+        "woorimal": "그러나 여러분은 택하신 족속이요, 왕 같은 제사장들이요, 거룩한 나라요, 그분의 소유된 백성이니 이는 여러분을 어둠에서 불러내어 그분의 놀라운 빛으로 들어가게 하신 분의 덕을 선포하게 하기 위한 것입니다.",
+        "krv": null,
+        "esv": null
+      }
+    },
+    {
+      "id": "topic-22",
+      "ref": "고린도전서 3:9",
+      "week": 10,
+      "group": "주제별 · 사역하는 삶",
+      "esvQuery": "1 Corinthians 3:9",
+      "texts": {
+        "woorimal": "우리는 하나님의 동역자들이요, 여러분은 하나님의 밭이며 하나님의 건물입니다.",
+        "krv": null,
+        "esv": null
+      }
+    }
+  ]
+}

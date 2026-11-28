@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>설정</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#6E5020}a:hover{color:#3B2F1E}
+button{font:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F6F0E3; font-family: 'Noto Sans KR', sans-serif; color: #3B2F1E; display: flex; flex-direction: column">
+<div style="flex-grow: 1; padding: 56px 24px 16px; display: flex; flex-direction: column; gap: 20px">
+<h1 style="margin: 0; font-family: 'Nanum Myeongjo', serif; font-weight: 700; font-size: 24px">설정</h1>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 13px; color: #75613F">글자 크기</div>
+<div style="display: flex; background: #EFE4CF; border-radius: 10px; padding: 3px; gap: 3px">
+<sc-for list="{{sizes}}" as="o" hint-placeholder-count="3">
+<button onClick="{{o.pick}}" style="{{o.style}}">{{o.label}}</button>
+</sc-for>
+</div>
+<div style="{{previewStyle}}">여호와는 나의 목자이시니 내게 부족한 것이 없습니다.</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 13px; color: #75613F">카드 앞면 힌트</div>
+<div style="display: flex; background: #EFE4CF; border-radius: 10px; padding: 3px; gap: 3px">
+<sc-for list="{{hints}}" as="o" hint-placeholder-count="3">
+<button onClick="{{o.pick}}" style="{{o.style}}">{{o.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="background: #FFFCF5; border: 0.5px solid #D9C9A3; border-radius: 14px; display: flex; flex-direction: column">
+<a href="Translation.dc.html" style="display: flex; justify-content: space-between; align-items: center; min-height: 48px; padding: 0 16px; text-decoration: none; color: #3B2F1E; font-size: 14px; border-bottom: 0.5px solid #E6DAC2"><span>번역본</span><span style="display: flex; align-items: center; gap: 6px; color: #75613F">우리말성경<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#75613F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span></a>
+<a href="#" style="display: flex; justify-content: space-between; align-items: center; min-height: 48px; padding: 0 16px; text-decoration: none; color: #3B2F1E; font-size: 14px; border-bottom: 0.5px solid #E6DAC2"><span>진도 내보내기</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#75613F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+<a href="#" style="display: flex; justify-content: space-between; align-items: center; min-height: 48px; padding: 0 16px; text-decoration: none; color: #3B2F1E; font-size: 14px"><span>진도 가져오기</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#75613F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+</div>
+<div style="background: #FFFCF5; border: 0.5px solid #D9C9A3; border-radius: 14px; display: flex; flex-direction: column">
+<a href="#" style="display: flex; justify-content: space-between; align-items: center; min-height: 48px; padding: 0 16px; text-decoration: none; color: #3B2F1E; font-size: 14px; border-bottom: 0.5px solid #E6DAC2"><span>저작권 정보</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#75613F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+<a href="#" style="display: flex; justify-content: space-between; align-items: center; min-height: 48px; padding: 0 16px; text-decoration: none; color: #3B2F1E; font-size: 14px; color: #A0482E"><span>진도 초기화</span></a>
+</div>
+<div style="font-size: 12px; color: #75613F; text-align: center">AST 암송 · 이 기기에만 저장돼요</div>
+</div>
+<nav style="display: flex; border-top: 0.5px solid #D9C9A3; background: #FFFCF5; padding: 8px 8px 24px">
+<a href="Home.dc.html" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0; text-decoration: none; color: #75613F; font-size: 11px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-6 8 6v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>홈</a>
+<a href="Roadmap.dc.html" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0; text-decoration: none; color: #75613F; font-size: 11px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>로드맵</a>
+<a href="Settings.dc.html" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0; text-decoration: none; color: #6E5020; font-size: 11px; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1.2l2-1.5-2-3.4-2.3 1a7 7 0 0 0-2-1.2L14.3 3h-4l-.4 2.5a7 7 0 0 0-2 1.2l-2.3-1-2 3.4 2 1.5a7 7 0 0 0 0 2.4l-2 1.5 2 3.4 2.3-1a7 7 0 0 0 2 1.2l.4 2.5h4l.4-2.5a7 7 0 0 0 2-1.2l2.3 1 2-3.4-2-1.5c.1-.4.1-.8.1-1.2z"/></svg>설정</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { size: '보통', hint: '초성' }; }
+  seg(opts, cur, key) {
+    return opts.map((label) => ({ label, pick: () => this.setState({ [key]: label }),
+      style: 'flex:1;height:40px;border:none;border-radius:8px;cursor:pointer;font-size:14px;' + (label === cur ? 'background:#FFFCF5;color:#3B2F1E;font-weight:500' : 'background:transparent;color:#6E5020') }));
+  }
+  renderVals() {
+    const px = { '작게': 15, '보통': 17, '크게': 20 }[this.state.size];
+    return { sizes: this.seg(['작게', '보통', '크게'], this.state.size, 'size'),
+      hints: this.seg(['초성', '첫 어절', '장절만'], this.state.hint, 'hint'),
+      previewStyle: "font-family:'Nanum Myeongjo',serif;line-height:1.8;color:#3B2F1E;padding:4px 2px;font-size:" + px + 'px' };
+  }
+}
+</script>
+</body>
+</html>

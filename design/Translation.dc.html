@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>번역본 선택</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#6E5020}a:hover{color:#3B2F1E}
+button{font:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F6F0E3; font-family: 'Noto Sans KR', sans-serif; color: #3B2F1E; display: flex; flex-direction: column; padding: 56px 28px 40px">
+<a href="Main.dc.html" aria-label="뒤로" style="width: 44px; height: 44px; display: flex; align-items: center; margin-left: -10px; color: #3B2F1E"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+<h1 style="margin: 16px 0 0; font-family: 'Nanum Myeongjo', serif; font-weight: 700; font-size: 26px; line-height: 1.4">어떤 번역본으로<br>암송하시나요?</h1>
+<p style="margin: 12px 0 0; font-size: 14px; line-height: 1.7; color: #75613F">AST 신청서에서 고른 번역본을 선택하세요. 검사는 이 번역본 기준으로 한 글자도 틀리지 않아야 해요.</p>
+<div style="display: flex; flex-direction: column; gap: 12px; margin-top: 28px">
+<sc-for list="{{options}}" as="o" hint-placeholder-count="3">
+<button onClick="{{o.pick}}" style="{{o.style}}">
+<span style="display: flex; flex-direction: column; gap: 4px; text-align: left">
+<span style="font-size: 17px; font-weight: 500; color: #3B2F1E">{{o.label}}</span>
+<span style="font-family: 'Nanum Myeongjo', serif; font-size: 13px; color: #75613F">{{o.sample}}</span>
+</span>
+<span style="{{o.dot}}"></span>
+</button>
+</sc-for>
+</div>
+<div style="flex-grow: 1"></div>
+<div style="font-size: 12px; color: #75613F; text-align: center; margin-bottom: 14px; line-height: 1.6">나중에 설정에서 바꿀 수 있어요. 진도는 그대로 유지돼요.</div>
+<a href="Home.dc.html" style="display: flex; align-items: center; justify-content: center; height: 54px; border-radius: 14px; background: #6E5020; color: #FFFCF5; text-decoration: none; font-size: 16px; font-weight: 500">{{cta}}</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { picked: 'woorimal' }; }
+  renderVals() {
+    const list = [
+      { id: 'woorimal', label: '우리말성경', sample: '여호와는 나의 목자이시니…' },
+      { id: 'krv', label: '개역개정', sample: '대한성서공회' },
+      { id: 'esv', label: 'ESV', sample: 'English Standard Version' }
+    ];
+    const picked = this.state.picked;
+    const options = list.map((o) => {
+      const on = o.id === picked;
+      return { ...o,
+        pick: () => this.setState({ picked: o.id }),
+        style: 'display:flex;align-items:center;justify-content:space-between;width:100%;min-height:76px;box-sizing:border-box;padding:16px 20px;border-radius:14px;cursor:pointer;background:#FFFCF5;border:' + (on ? '1.5px solid #6E5020' : '0.5px solid #D9C9A3'),
+        dot: 'width:20px;height:20px;border-radius:50%;box-sizing:border-box;flex-shrink:0;' + (on ? 'border:6px solid #6E5020;background:#FFFCF5' : 'border:1.5px solid #C9B68E')
+      };
+    });
+    const label = list.find((o) => o.id === picked).label;
+    return { options, cta: label + '로 시작' };
+  }
+}
+</script>
+</body>
+</html>

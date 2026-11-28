@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>로드맵</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#6E5020}a:hover{color:#3B2F1E}
+button{font:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F6F0E3; font-family: 'Noto Sans KR', sans-serif; color: #3B2F1E; display: flex; flex-direction: column">
+<div style="padding: 56px 24px 12px; display: flex; flex-direction: column; gap: 6px">
+<h1 style="margin: 0; font-family: 'Nanum Myeongjo', serif; font-weight: 700; font-size: 24px">100일의 여정</h1>
+<div style="font-size: 13px; color: #75613F">113절 + 사도신경 · 3/13 파이널</div>
+</div>
+<div style="flex-grow: 1; overflow-y: auto; padding: 8px 24px 16px; display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{weeks}}" as="w" hint-placeholder-count="8">
+<a href="Week.dc.html" style="{{w.rowStyle}}">
+<span style="{{w.badgeStyle}}">{{w.n}}</span>
+<span style="flex-grow: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0">
+<span style="font-size: 15px; font-weight: 500; color: #3B2F1E">{{w.title}}</span>
+<span style="font-size: 12px; color: #75613F">{{w.sub}}</span>
+</span>
+<span style="font-size: 12px; color: #6E5020; white-space: nowrap">{{w.status}}</span>
+</a>
+</sc-for>
+</div>
+<nav style="display: flex; border-top: 0.5px solid #D9C9A3; background: #FFFCF5; padding: 8px 8px 24px">
+<a href="Home.dc.html" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0; text-decoration: none; color: #75613F; font-size: 11px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-6 8 6v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>홈</a>
+<a href="Roadmap.dc.html" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0; text-decoration: none; color: #6E5020; font-size: 11px; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>로드맵</a>
+<a href="Settings.dc.html" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0; text-decoration: none; color: #75613F; font-size: 11px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1.2l2-1.5-2-3.4-2.3 1a7 7 0 0 0-2-1.2L14.3 3h-4l-.4 2.5a7 7 0 0 0-2 1.2l-2.3-1-2 3.4 2 1.5a7 7 0 0 0 0 2.4l-2 1.5 2 3.4 2.3-1a7 7 0 0 0 2 1.2l.4 2.5h4l.4-2.5a7 7 0 0 0 2-1.2l2.3 1 2-3.4-2-1.5c.1-.4.1-.8.1-1.2z"/></svg>설정</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const WEEKS = [
+ ['이사야 53:1-7','12/4 – 12/11 · 7절'],['이사야 53:8-12','12/12 – 12/18 · 5절'],['시편 23편','12/19 – 12/25 · 6절'],
+ ['사도신경','12/26 – 1/1'],['십계명','1/2 – 1/8 · 16절'],['주기도문','1/9 – 1/15 · 9절'],
+ ['주제별 ①','1/16 – 1/22 · 7절'],['주제별 ②','1/23 – 1/29 · 10절'],['주제별 ③','1/30 – 2/5 · 6절'],
+ ['주제별 ④','2/6 – 2/12 · 8절'],['로마서 8:1-10','2/13 – 2/19 · 10절'],['로마서 8:11-20','2/20 – 2/26 · 10절'],
+ ['로마서 8:21-29','2/27 – 3/5 · 9절'],['로마서 8:30-39','3/6 – 3/12 · 10절'],['파이널','3/13 (토) · 빈칸 100문제']];
+class Component extends DCLogic {
+  renderVals() {
+    const current = 0;
+    const weeks = WEEKS.map((w, i) => {
+      const cur = i === current, fin = i === WEEKS.length - 1;
+      return { n: fin ? 'F' : String(i + 1), title: w[0], sub: w[1],
+        status: cur ? '6/7 · 진행 중' : (fin ? '' : '예정'),
+        rowStyle: 'display:flex;align-items:center;gap:14px;min-height:56px;padding:10px 14px;border-radius:12px;text-decoration:none;box-sizing:border-box;' + (cur ? 'background:#FFFCF5;border:1.5px solid #6E5020' : 'background:#FFFCF5;border:0.5px solid #D9C9A3'),
+        badgeStyle: 'width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;flex-shrink:0;' + (cur ? 'background:#6E5020;color:#FFFCF5' : 'background:#EFE4CF;color:#6E5020') };
+    });
+    return { weeks };
+  }
+}
+</script>
+</body>
+</html>
