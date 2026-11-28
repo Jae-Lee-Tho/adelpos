@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import FlipCard from '../components/FlipCard'
 import { CloseIcon, ProgressBar } from '../components/ui'
-import { allIds, cardById, weeks } from '../data'
+import { allIds, cardById, groupLabel, refLabel, weeks } from '../data'
 import { t } from '../i18n'
 import { hint } from '../lib/hint'
 import { buildQueue, rate, requeue, type Grade } from '../lib/srs'
@@ -66,7 +66,7 @@ export default function Study() {
       <Header pos={pos} len={queue.length} />
       <div style={{ display: 'flex', gap: 8 }}>
         <span className="pill" style={{ fontWeight: 400 }}>{session.fresh.has(id) ? t('새 카드', 'New') : t('복습', 'Review')}</span>
-        <span className="t12 muted" style={{ padding: '4px 0' }}>{card.group} · {t(`${card.week}주차`, `Week ${card.week}`)}</span>
+        <span className="t12 muted" style={{ padding: '4px 0' }}>{groupLabel(card)} · {t(`${card.week}주차`, `Week ${card.week}`)}</span>
       </div>
       <FlipCard
         key={pos}
@@ -74,14 +74,14 @@ export default function Study() {
         onFlip={() => setFlipped(!flipped)}
         front={
           <>
-            <span className="ref">{card.ref}</span>
+            <span className="ref">{refLabel(card)}</span>
             <span className="hint">{hint(text, settings.hintLevel, english)}</span>
             <span className="t12 muted">{t('눌러서 말씀 보기', 'Tap to see the verse')}</span>
           </>
         }
         back={
           <>
-            <span className="ref">{card.ref}</span>
+            <span className="ref">{refLabel(card)}</span>
             {own === null && <span className="t12 muted">{t('이 번역본 본문 준비 중 · 우리말성경으로 보여드려요', "This translation isn't ready yet · showing 우리말성경")}</span>}
             <span className={'verse' + (own === null ? ' pending' : '') + (english ? ' en' : '')}>{text}</span>
             <span className="t12 muted">{english && 'ESV · '}{t('다시 눌러 힌트로', 'Tap again for the hint')}</span>

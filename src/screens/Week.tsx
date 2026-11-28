@@ -1,6 +1,6 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { BackButton } from '../components/ui'
-import { cardById, translationLabel, unit, weekLabel, weeks } from '../data'
+import { cardById, rangeLabel, refLabel, translationLabel, unit, weekLabel, weeks } from '../data'
 import { mdDow, progress, t } from '../i18n'
 import { useStore } from '../store'
 
@@ -25,7 +25,7 @@ export default function Week() {
         <div className="ref">{t(`${week.week}주차 · 점검`, `Week ${week.week} · Check`)} {week.checkDates.map(mdDow).join(' · ')}</div>
         <h1>{weekLabel(week)}</h1>
         <div className="t12 muted">{translationLabel(tr)} · {progress(good, cards.length, unit(week))}</div>
-        {weekLabel(week) !== week.title && !weekLabel(week).includes(week.range) && <div className="t12 muted">{week.range}</div>}
+        {week.title.startsWith('주제별') && <div className="t12 muted">{rangeLabel(week)}</div>}
       </div>
       <div className="card passage" style={{ flex: 1 }}>
         {pending && (
@@ -43,7 +43,7 @@ export default function Week() {
               <li key={c.id}>
                 {numbered && <span className="no">{verseNo(c.ref)}</span>}
                 <span className="col" style={{ flex: 1, gap: 4 }}>
-                  {!numbered && <span className="ref">{c.ref}</span>}
+                  {!numbered && <span className="ref">{refLabel(c)}</span>}
                   <span className={'text' + (own === null ? ' pending' : tr === 'esv' ? ' en' : '')}>{own ?? c.texts.woorimal}</span>
                   <span className={'status ' + (status ?? '')}>
                     {status === 'good' ? t('완벽', 'Got it') : status ? t('다시', 'Again') : t('새 카드', 'New')}

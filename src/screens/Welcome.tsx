@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { program, totalVerses, weeks } from '../data'
+import { program, toEnglish, totalVerses, weeks } from '../data'
 import { monthDay, t } from '../i18n'
 
 export default function Welcome() {
@@ -12,7 +12,7 @@ export default function Welcome() {
         <div className="rule" style={{ margin: '28px 0' }} />
         <div className="card col" style={{ padding: '24px 22px', gap: 14 }}>
           <p className="serif" style={{ fontSize: 17, lineHeight: 1.9 }}>{themeVerse.text}</p>
-          <div className="ref">{themeVerse.ref}</div>
+          <div className="ref">{t(themeVerse.ref, toEnglish(themeVerse.ref))}</div>
         </div>
         <div className="col muted t14" style={{ marginTop: 28, gap: 8, lineHeight: 1.6 }}>
           <div>{monthDay(program.start)} – {monthDay(program.end)} · {t(`${weeks.length}주`, `${weeks.length} weeks`)}</div>

@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router-dom'
 import { CheckIcon } from '../components/ui'
-import { allIds, cardById, weeks } from '../data'
+import { allIds, cardById, refLabel, weeks } from '../data'
 import { t } from '../i18n'
 import { addDays, getStatus } from '../lib/schedule'
 import { buildQueue } from '../lib/srs'
@@ -33,7 +33,7 @@ export default function Done() {
           <div className="row"><span>{t('복습', 'Review')}</span><span>{t(`${tomorrow.reviews.length}장`, `${tomorrow.reviews.length} cards`)}</span></div>
           <div className="row">
             <span>{t('새 카드', 'New')}</span>
-            <span>{first ? cardById[first].ref + (rest.length ? t(` 외 ${rest.length}장`, ` +${rest.length} more`) : '') : t('없음', 'None')}</span>
+            <span>{first ? refLabel(cardById[first]) + (rest.length ? t(` 외 ${rest.length}장`, ` +${rest.length} more`) : '') : t('없음', 'None')}</span>
           </div>
           {daysToCheck !== null && (
             <div className="row">
