@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { NavLink, useNavigate } from 'react-router-dom'
+import { t } from '../i18n'
 
 const Svg = ({ size = 22, sw = 1.6, children }: { size?: number; sw?: number; children: ReactNode }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={sw} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -22,19 +23,19 @@ const GearIcon = () => (
 export function Tabs() {
   return (
     <nav className="tabs">
-      <NavLink to="/" end><HomeIcon />홈</NavLink>
-      <NavLink to="/roadmap"><BookIcon />로드맵</NavLink>
-      <NavLink to="/settings"><GearIcon />설정</NavLink>
+      <NavLink to="/" end><HomeIcon />{t('홈', 'Home')}</NavLink>
+      <NavLink to="/roadmap"><BookIcon />{t('로드맵', 'Roadmap')}</NavLink>
+      <NavLink to="/settings"><GearIcon />{t('설정', 'Settings')}</NavLink>
     </nav>
   )
 }
 
 /** 앱 안에서 들어왔으면 이전 화면으로, 주소로 바로 열었으면 fallback으로 */
-export function BackButton({ fallback, label = '뒤로' }: { fallback: string; label?: string }) {
+export function BackButton({ fallback }: { fallback: string }) {
   const navigate = useNavigate()
   const back = () => (window.history.state?.idx > 0 ? navigate(-1) : navigate(fallback, { replace: true }))
   return (
-    <button className="icon-btn" aria-label={label} onClick={back}>
+    <button className="icon-btn" aria-label={t('뒤로', 'Back')} onClick={back}>
       <BackIcon />
     </button>
   )

@@ -19,7 +19,7 @@ describe('storage', () => {
     expect(load('onboarded')).toBe(true)
   })
   it('값이 없거나 깨져 있으면 기본값', () => {
-    expect(load('settings')).toEqual({ fontScale: 1, hintLevel: 'chosung', translation: 'woorimal' })
+    expect(load('settings')).toEqual({ fontScale: 1, hintLevel: 'chosung', translation: 'woorimal', lang: 'ko' })
     mem.set('ast:v1:cards', '{oops')
     expect(load('cards')).toEqual({})
   })
@@ -47,13 +47,14 @@ describe('storage', () => {
   })
   it('내보내기 → 다른 기기에서 가져오기', () => {
     save('cards', { 'isa53-1': rate(undefined, 'again', new Date('2026-12-04T20:00:00Z')) })
-    save('settings', { fontScale: 1.2, hintLevel: 'first', translation: 'krv' })
+    save('settings', { fontScale: 1.2, hintLevel: 'first', translation: 'krv', lang: 'en' })
     save('onboarded', true)
     const file = exportData()
     mem.clear()
     expect(importData(file)).toBe(true)
     expect(load('cards')['isa53-1'].lastRating).toBe('again')
     expect(load('settings').translation).toBe('krv')
+    expect(load('settings').lang).toBe('en')
     expect(load('onboarded')).toBe(true)
   })
   it('엉뚱한 파일은 가져오지 않는다', () => {
@@ -64,7 +65,7 @@ describe('storage', () => {
   })
   it('진도 초기화는 설정을 남긴다', () => {
     save('cards', { a: rate(undefined, 'good', new Date()) })
-    save('settings', { fontScale: 1.2, hintLevel: 'ref', translation: 'woorimal' })
+    save('settings', { fontScale: 1.2, hintLevel: 'ref', translation: 'woorimal', lang: 'ko' })
     resetProgress()
     expect(load('cards')).toEqual({})
     expect(load('log')).toEqual([])

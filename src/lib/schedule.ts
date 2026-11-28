@@ -18,8 +18,6 @@ export const diffDays = (from: string, to: string) => Math.round((utc(to) - utc(
 export const md = (d: string) => `${+d.slice(5, 7)}/${+d.slice(8, 10)}`
 /** 0=일 … 6=토 */
 export const dow = (d: string) => new Date(utc(d)).getUTCDay()
-/** '12/11 (금)' */
-export const mdDow = (d: string) => `${md(d)} (${'일월화수목금토'[dow(d)]})`
 
 /** 점검 전날과 점검 당일(금·토)이면 그 주차 카드 전체를 복습에 넣는다 */
 export const isCheckPrep = (today: string, w: WeekDates) =>

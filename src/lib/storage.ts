@@ -6,6 +6,7 @@ export interface Settings {
   fontScale: number
   hintLevel: HintLevel
   translation: Translation
+  lang: 'ko' | 'en'
 }
 export interface Stored {
   cards: States
@@ -20,7 +21,7 @@ const LOG_MAX = 2000
 const defaults = (): Stored => ({
   cards: {},
   log: [],
-  settings: { fontScale: 1, hintLevel: 'chosung', translation: 'woorimal' },
+  settings: { fontScale: 1, hintLevel: 'chosung', translation: 'woorimal', lang: 'ko' },
   onboarded: false,
 })
 

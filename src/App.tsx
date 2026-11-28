@@ -19,6 +19,9 @@ export default function App() {
     document.documentElement.style.setProperty('--fs', String(settings.fontScale))
   }, [settings.fontScale])
   useEffect(() => {
+    document.documentElement.lang = settings.lang
+  }, [settings.lang])
+  useEffect(() => {
     window.scrollTo(0, 0)
   }, [pathname])
 

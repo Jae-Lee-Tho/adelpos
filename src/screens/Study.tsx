@@ -3,15 +3,14 @@ import { Link, useSearchParams } from 'react-router-dom'
 import FlipCard from '../components/FlipCard'
 import { CloseIcon, ProgressBar } from '../components/ui'
 import { allIds, cardById, weeks } from '../data'
+import { t } from '../i18n'
 import { hint } from '../lib/hint'
 import { buildQueue, rate, requeue, type Grade } from '../lib/srs'
 import { now, today } from '../now'
 import { getState, update, useStore } from '../store'
 
-const GRADES: { grade: Grade; label: string }[] = [
-  { grade: 'again', label: '다시' },
-  { grade: 'good', label: '완벽' },
-]
+const GRADES: Grade[] = ['again', 'good']
+const gradeLabel = (g: Grade) => (g === 'good' ? t('완벽', 'Got it') : t('다시', 'Again'))
 
 export default function Study() {
   const { cards: states, log, settings } = useStore()
@@ -36,8 +35,8 @@ export default function Study() {
       <div className="screen pad study">
         <Header pos={queue.length} len={queue.length} />
         <div className="col center" style={{ flex: 1, justifyContent: 'center', alignItems: 'center', gap: 16 }}>
-          <div className="serif" style={{ fontSize: 22, fontWeight: 700 }}>오늘 분량을 마쳤어요</div>
-          <Link className="btn" to="/done" replace state={{ seen: grades.length, perfect: grades.filter((g) => g === 'good').length }}>결과 보기</Link>
+          <div className="serif" style={{ fontSize: 22, fontWeight: 700 }}>{t('오늘 분량을 마쳤어요', "You're done for today")}</div>
+          <Link className="btn" to="/done" replace state={{ seen: grades.length, perfect: grades.filter((g) => g === 'good').length }}>{t('결과 보기', 'See results')}</Link>
         </div>
       </div>
     )
@@ -66,8 +65,8 @@ export default function Study() {
     <div className="screen pad study">
       <Header pos={pos} len={queue.length} />
       <div style={{ display: 'flex', gap: 8 }}>
-        <span className="pill" style={{ fontWeight: 400 }}>{session.fresh.has(id) ? '새 카드' : '복습'}</span>
-        <span className="t12 muted" style={{ padding: '4px 0' }}>{card.group} · {card.week}주차</span>
+        <span className="pill" style={{ fontWeight: 400 }}>{session.fresh.has(id) ? t('새 카드', 'New') : t('복습', 'Review')}</span>
+        <span className="t12 muted" style={{ padding: '4px 0' }}>{card.group} · {t(`${card.week}주차`, `Week ${card.week}`)}</span>
       </div>
       <FlipCard
         key={pos}
@@ -77,28 +76,26 @@ export default function Study() {
           <>
             <span className="ref">{card.ref}</span>
             <span className="hint">{hint(text, settings.hintLevel, english)}</span>
-            <span className="t12 muted">{english && 'ESV · '}눌러서 말씀 보기</span>
+            <span className="t12 muted">{t('눌러서 말씀 보기', 'Tap to see the verse')}</span>
           </>
         }
         back={
           <>
             <span className="ref">{card.ref}</span>
-            {own === null && <span className="t12 muted">이 번역본 본문 준비 중 · 우리말성경으로 보여드려요</span>}
+            {own === null && <span className="t12 muted">{t('이 번역본 본문 준비 중 · 우리말성경으로 보여드려요', "This translation isn't ready yet · showing 우리말성경")}</span>}
             <span className={'verse' + (own === null ? ' pending' : '') + (english ? ' en' : '')}>{text}</span>
-            <span className="t12 muted">{english && 'ESV · '}다시 눌러 힌트로</span>
+            <span className="t12 muted">{english && 'ESV · '}{t('다시 눌러 힌트로', 'Tap again for the hint')}</span>
           </>
         }
       />
       {flipped ? (
         <div className="rating">
           {GRADES.map((g) => (
-            <button key={g.grade} className={g.grade} onClick={() => grade(g.grade)}>
-              {g.label}
-            </button>
+            <button key={g} className={g} onClick={() => grade(g)}>{gradeLabel(g)}</button>
           ))}
         </div>
       ) : (
-        <div className="rating-wait">먼저 떠올려 보고, 카드를 눌러 확인하세요</div>
+        <div className="rating-wait">{t('먼저 떠올려 보고, 카드를 눌러 확인하세요', 'Recall it first, then tap the card to check')}</div>
       )}
     </div>
   )
@@ -107,7 +104,7 @@ export default function Study() {
 function Header({ pos, len }: { pos: number; len: number }) {
   return (
     <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-      <Link className="icon-btn" to="/" aria-label="학습 닫기"><CloseIcon /></Link>
+      <Link className="icon-btn" to="/" aria-label={t('학습 닫기', 'Close')}><CloseIcon /></Link>
       <div style={{ flex: 1 }}><ProgressBar value={pos} max={len} /></div>
       <div className="t13 muted" style={{ minWidth: 36, textAlign: 'right' }}>{Math.min(pos + 1, len)} / {len}</div>
     </div>
