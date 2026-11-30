@@ -22,6 +22,9 @@ describe('ast-2026.json', () => {
     expect(cards.filter((c) => !c.texts.esv).map((c) => c.id)).toEqual(['creed-1', 'creed-2', 'creed-3'])
     for (const c of filled) expect(hint(c.texts.esv!, 'chosung', true), c.id).not.toMatch(/[A-Za-z]{2}/)
   })
+  it('개역개정 본문은 빈 칸 없음', () => {
+    for (const c of cards) expect(c.texts.krv?.trim().length, c.id).toBeGreaterThan(0)
+  })
   it('ESV 저작권 문구 전체', () => {
     expect(program.translations.find((t) => t.id === 'esv')?.copyright).toBe(
       'Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.',
